@@ -1,0 +1,6 @@
+{
+  "name": "Dashboard Layanan Kantor",
+  "description": "Dashboard interaktif untuk memonitor ijin keluar kantor, agenda kegiatan/ruangan, serta sarana prasarana kantor berbasis Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
